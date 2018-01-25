@@ -27,5 +27,5 @@ Welcome to the algorithm-practice wiki!
    #+end_src
 
    #+RESULTS:
-   [[file:test.png]]
+   [[test.png]]
 
